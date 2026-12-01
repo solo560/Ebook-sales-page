@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Naira Online: Earn Your First ₦100,000 from Home</title>
+<meta name="description" content="A step-by-step guide for Nigerians who want to earn online with no capital and no experience.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html{color-scheme:light}
+/* Styles */
+:root{
+  --green:#0B5D3B; --green-dark:#07402a; --mint:#E4F2EA; --ink:#15211B;
+  --muted:#52615A; --gold:#F6B72C; --gold-dark:#d99a0e; --bg:#F6F9F7; --white:#fff;
+  --head:'Sora','Segoe UI',Arial,sans-serif; --body:'Inter','Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+img{max-width:100%}
+.wrap{width:100%;max-width:1020px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--head);line-height:1.2;letter-spacing:-.01em}
+h2{font-size:clamp(1.55rem,5vw,2.2rem);margin-bottom:14px}
+section{padding:56px 0}
+.lead{color:var(--muted);max-width:60ch}
+
+/* buttons */
+.btn{display:inline-block;background:var(--gold);color:#241a00;font-family:var(--head);font-weight:800;font-size:1.05rem;
+  text-decoration:none;padding:17px 34px;border-radius:14px;box-shadow:0 5px 0 var(--gold-dark);transition:transform .15s,box-shadow .15s;text-align:center}
+.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--gold-dark)}
+.btn:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px var(--green)}
+.btn.block{display:block;width:100%}
+.btn{min-height:56px;line-height:1.2;display:inline-flex;align-items:center;justify-content:center}
+.btn.block{display:flex}
+@media(max-width:759px){.hero .btn,.final .btn{display:flex;width:100%;font-size:1.15rem;padding:19px 20px}}
+.note{font-size:.88rem;color:var(--muted);margin-top:12px}
+
+/* hero */
+.hero{background:var(--green);color:#fff;padding:48px 0 60px;overflow:hidden}
+.hero-grid{display:grid;gap:36px;align-items:center}
+.hero h1{font-size:clamp(1.9rem,7.2vw,3.1rem);font-weight:800;margin-bottom:16px}
+.hero p{color:#d6eadf;font-size:1.08rem;max-width:52ch;margin-bottom:26px}
+.hero .note{color:#b9d6c8}
+.ticks{list-style:none;margin:0 0 26px;display:grid;gap:8px;color:#fff;font-weight:500}
+.ticks li::before{content:"✓";color:var(--gold);font-weight:800;margin-right:10px}
+
+/* cover */
+.cover-stage{display:flex;justify-content:center}
+.mock{perspective:1100px;padding:10px 0 34px;position:relative}
+.mock::after{content:"";position:absolute;left:12%;right:2%;bottom:6px;height:26px;background:radial-gradient(ellipse at center,rgba(0,0,0,.45),transparent 70%);filter:blur(4px)}
+.book3d{position:relative;z-index:1;width:min(68vw,290px);aspect-ratio:600/840;transform:rotateY(-18deg) rotateX(3deg) rotateZ(-1deg);
+  border-radius:3px 8px 8px 3px;overflow:hidden;
+  box-shadow:3px 2px 0 #f1f1ea,6px 4px 0 #d6d6cd,9px 6px 0 #f1f1ea,14px 10px 0 #c9c9c0,22px 26px 40px rgba(0,0,0,.45)}
+.book3d svg{display:block;width:100%;height:100%}
+
+/* problems */
+.cards{display:grid;gap:14px;margin-top:22px}
+.card{background:var(--white);border-radius:14px;padding:20px 22px;border:1px solid #dce8e1}
+.card h3{font-size:1.05rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.97rem}
+.problems .card{border-left:6px solid #c0392b}
+.benefits{background:var(--mint)}
+.benefits .card{border:0;border-left:6px solid var(--green)}
+
+/* included */
+.inc-grid{display:grid;gap:10px;margin-top:22px;counter-reset:ch}
+.inc{background:var(--white);border:1px solid #dce8e1;border-radius:12px;padding:14px 18px;display:flex;gap:14px;align-items:flex-start}
+.inc span.n{flex:0 0 34px;height:34px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--head);font-weight:700;font-size:.9rem;display:flex;align-items:center;justify-content:center}
+.inc b{display:block;font-size:1rem}
+.inc small{color:var(--muted);font-size:.9rem}
+.bonus{margin-top:18px;background:var(--green);color:#fff;border-radius:14px;padding:22px}
+.bonus h3{color:var(--gold);margin-bottom:6px}
+.bonus p{color:#d6eadf;font-size:.97rem}
+
+/* testimonials */
+.tgrid{display:grid;gap:14px;margin-top:22px}
+.quote{background:var(--white);border:2px dashed #b7cfc1;border-radius:14px;padding:22px}
+.quote p{font-style:italic;color:var(--muted)}
+.quote .who{margin-top:12px;font-weight:600;font-style:normal;color:var(--ink);font-size:.95rem}
+
+/* price */
+.price-sec{background:var(--green);color:#fff;text-align:center}
+.pricebox{background:#fff;color:var(--ink);border-radius:20px;max-width:460px;margin:24px auto 0;padding:32px 24px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.price{font-family:var(--head);font-weight:800;font-size:3.4rem;color:var(--green);line-height:1}
+.pricebox ul{list-style:none;text-align:left;margin:20px 0 24px;display:grid;gap:8px;font-size:.98rem}
+.pricebox li::before{content:"✓";color:var(--green);font-weight:800;margin-right:10px}
+.price-sec h2{color:#fff}
+
+/* faq */
+details{background:#fff;border:1px solid #dce8e1;border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 20px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--green);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 20px 18px;color:var(--muted);font-size:.97rem}
+
+/* footer + sticky bar */
+.final{text-align:center}
+footer{text-align:center;font-size:.82rem;color:var(--muted);padding:0 20px 30px;max-width:640px;margin:0 auto}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #dce8e1;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));
+  display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:50;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.sticky .p{font-family:var(--head);font-weight:800;color:var(--green);font-size:1.2rem}
+.sticky .btn{flex:1;max-width:240px;min-height:52px;padding:12px 22px;font-size:1.05rem;box-shadow:0 3px 0 var(--gold-dark)}
+
+@media(min-width:760px){
+  body{font-size:18px;padding-bottom:0}
+  section{padding:80px 0}
+  .hero{padding:80px 0}
+  .hero-grid{grid-template-columns:1.2fr .8fr}
+  .cards.three{grid-template-columns:repeat(3,1fr)}
+  .cards.two{grid-template-columns:repeat(2,1fr)}
+  .inc-grid{grid-template-columns:repeat(2,1fr)}
+  .tgrid{grid-template-columns:repeat(3,1fr)}
+  .sticky{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Earn your first ₦100,000 online, even if you have no capital and no experience</h1>
+      <p>Naira Online is a step-by-step guide that shows Nigerians how to pick a skill, find paying clients, and get paid, using only a phone or laptop and data.</p>
+      <ul class="ticks">
+        <li>Plain language, no jargon</li>
+        <li>Free tools and free learning sources</li>
+        <li>A 30-day action plan you can start today</li>
+      </ul>
+      <a class="btn" href="https://selar.com/1c71607183" rel="noopener">BUY NOW</a>
+      <p class="note">Instant download after payment. Read on any phone.</p>
+    </div>
+    <div class="cover-stage" aria-label="E-book cover">
+      <div class="mock"><div class="book3d"><svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" role="img" aria-label="Naira Online e-book cover">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#0E7A4E"/><stop offset="1" stop-color="#05301F"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD561"/><stop offset="1" stop-color="#E9A416"/></linearGradient>
+<linearGradient id="crease" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".05" stop-color="#fff" stop-opacity=".16"/><stop offset=".09" stop-color="#000" stop-opacity=".28"/><stop offset=".16" stop-color="#000" stop-opacity="0"/></linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="600" height="840" fill="url(#bg)"/>
+<!-- decorative rings -->
+<g fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="2"><circle cx="470" cy="250" r="120"/><circle cx="470" cy="250" r="180"/><circle cx="470" cy="250" r="240"/><circle cx="470" cy="250" r="300"/></g>
+<!-- rising bars -->
+<g fill="#fff" fill-opacity=".07"><rect x="330" y="640" width="46" height="120"/><rect x="390" y="590" width="46" height="170"/><rect x="450" y="530" width="46" height="230"/><rect x="510" y="460" width="46" height="300"/></g>
+<!-- top line -->
+<text x="64" y="86" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#BFE3CF" letter-spacing="1">The beginner’s guide</text>
+<rect x="64" y="104" width="70" height="5" fill="url(#gold)"/>
+<!-- naira coin -->
+<circle cx="440" cy="250" r="118" fill="url(#gold)"/>
+<circle cx="440" cy="250" r="102" fill="none" stroke="#B87A00" stroke-opacity=".45" stroke-width="4"/>
+<text x="440" y="298" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="150" font-weight="900" fill="#0B5D3B">₦</text>
+<!-- title -->
+<text x="60" y="440" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="104" font-weight="900" fill="#fff">NAIRA</text>
+<text x="60" y="535" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="104" font-weight="900" fill="url(#gold)">ONLINE</text>
+<!-- subtitle -->
+<text x="64" y="598" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#fff">Earn your first ₦100,000</text>
+<text x="64" y="636" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#fff">from home</text>
+<text x="64" y="684" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#BFE3CF">No capital. No experience.</text>
+<text x="64" y="710" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#BFE3CF">Just a phone and a plan.</text>
+<!-- author bar -->
+<rect x="0" y="768" width="600" height="72" fill="#fff"/>
+<rect x="0" y="768" width="600" height="6" fill="url(#gold)"/>
+<text x="64" y="814" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#07402A">Obah Solomon</text>
+<text x="540" y="814" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#52615A">12 chapters + templates</text>
+<!-- spine crease + gloss -->
+<rect width="600" height="840" fill="url(#crease)"/>
+<rect width="600" height="840" fill="url(#gloss)"/>
+</svg>
+</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- INTRO -->
+<section>
+  <div class="wrap">
+    <h2>You don’t need a job offer to start earning</h2>
+    <p class="lead">Thousands of Nigerian businesses need help with social media, design, writing, admin, and video, and most of them can’t find reliable people. This e-book shows you how to become that person. You learn one skill, build proof of your work, find your first clients, and get paid safely.</p>
+  </div>
+</section>
+
+<!-- PROBLEMS -->
+<section class="problems" style="padding-top:0">
+  <div class="wrap">
+    <h2>Does this sound like you?</h2>
+    <div class="cards two">
+      <div class="card"><h3>“I don’t know which skill to learn.”</h3><p>You see ten options online and end up doing none of them. The book gives you a simple test to pick one.</p></div>
+      <div class="card"><h3>“I have no experience or portfolio.”</h3><p>Clients want proof. You’ll learn five ways to build samples without a single paying customer.</p></div>
+      <div class="card"><h3>“I don’t know where to find clients.”</h3><p>Ready-made messages and a daily outreach routine show you where to look and what to say.</p></div>
+      <div class="card"><h3>“I’m scared of scams.”</h3><p>A full chapter covers red flags, safe payment habits, and how to protect your money and time.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits">
+  <div class="wrap">
+    <h2>What you’ll be able to do after reading</h2>
+    <div class="cards three">
+      <div class="card"><h3>Choose a skill with demand</h3><p>Pick from 7 beginner-friendly skills businesses already pay for.</p></div>
+      <div class="card"><h3>Learn fast, spend little</h3><p>Follow a two-week plan using free courses and tutorials.</p></div>
+      <div class="card"><h3>Land your first client</h3><p>Use proven outreach steps for both Nigerian and international clients.</p></div>
+      <div class="card"><h3>Price with confidence</h3><p>Build packages and work backward from your ₦100,000 goal.</p></div>
+      <div class="card"><h3>Get paid properly</h3><p>Use deposits, invoices, and payment options that suit Nigerians.</p></div>
+      <div class="card"><h3>Keep clients coming</h3><p>Deliver work that earns testimonials, repeat orders, and referrals.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section>
+  <div class="wrap">
+    <h2>What’s inside the e-book</h2>
+    <p class="lead">12 practical chapters, plus copy-and-paste templates.</p>
+    <div class="inc-grid">
+      <div class="inc"><span class="n">1</span><div><b>Why freelancing works for Nigerians</b><small>The opportunity and the right mindset</small></div></div>
+      <div class="inc"><span class="n">2</span><div><b>Choosing your money skill</b><small>A three-question test</small></div></div>
+      <div class="inc"><span class="n">3</span><div><b>Seven beginner-friendly skills</b><small>Tools, clients, and who needs each one</small></div></div>
+      <div class="inc"><span class="n">4</span><div><b>Learning fast and free</b><small>A two-week learning plan</small></div></div>
+      <div class="inc"><span class="n">5</span><div><b>Building a portfolio from zero</b><small>Five ways to create proof</small></div></div>
+      <div class="inc"><span class="n">6</span><div><b>Setting up your online presence</b><small>Profile, positioning, and posting</small></div></div>
+      <div class="inc"><span class="n">7</span><div><b>Where to find your first clients</b><small>Local and international routes</small></div></div>
+      <div class="inc"><span class="n">8</span><div><b>How to price your work</b><small>Packages and retainers</small></div></div>
+      <div class="inc"><span class="n">9</span><div><b>Getting paid safely</b><small>Local and foreign payments</small></div></div>
+      <div class="inc"><span class="n">10</span><div><b>Delivering work that gets referrals</b><small>Five habits clients love</small></div></div>
+      <div class="inc"><span class="n">11</span><div><b>Avoiding scams</b><small>Red flags and safe rules</small></div></div>
+      <div class="inc"><span class="n">12</span><div><b>Your 30-day action plan</b><small>Week-by-week steps</small></div></div>
+    </div>
+    <div class="bonus">
+      <h3>Bonus: 5 ready-to-use templates</h3>
+      <p>First-contact message, follow-up, simple project agreement, testimonial request, and referral request. Copy, edit, send.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section style="background:#fff">
+  <div class="wrap">
+    <h2>What readers are saying</h2>
+    <div class="tgrid">
+      <!-- Replace each placeholder with a REAL review and name once you have them -->
+      <div class="quote"><p>[Placeholder: add a real reader review here.]</p><p class="who">[Name, City]</p></div>
+      <div class="quote"><p>[Placeholder: add a real reader review here.]</p><p class="who">[Name, City]</p></div>
+      <div class="quote"><p>[Placeholder: add a real reader review here.]</p><p class="who">[Name, City]</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE -->
+<section class="price-sec" id="buy">
+  <div class="wrap">
+    <h2>Get the e-book today</h2>
+    <div class="pricebox">
+      <div class="price">₦2,000</div>
+      <!-- Change the price above and in the sticky bar to your own price -->
+      <ul>
+        <li>12-chapter PDF guide, instant download</li>
+        <li>5 copy-and-paste message templates</li>
+        <li>30-day action plan</li>
+        <li>Works on any phone, tablet, or laptop</li>
+      </ul>
+      <a class="btn block" href="https://selar.com/1c71607183" rel="noopener">BUY NOW</a>
+      <p class="note">Secure checkout on Selar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap" style="max-width:760px">
+    <h2>Frequently asked questions</h2>
+    <details><summary>Do I need money to start?</summary><p>No. The skills in this guide can be learned with free resources. You only need a phone or laptop and internet data.</p></details>
+    <details><summary>I have no experience. Is this for me?</summary><p>Yes. The e-book is written for complete beginners and shows you how to build a portfolio from nothing.</p></details>
+    <details><summary>How soon will I earn ₦100,000?</summary><p>It depends on your skill, effort, and how consistently you reach out to clients. Some readers will see results faster than others, and no income is guaranteed. The book gives you the plan and the numbers to work toward.</p></details>
+    <details><summary>How do I receive the e-book?</summary><p>After payment on Selar, you get an instant download link and an email copy.</p></details>
+    <details><summary>Can I read it on my phone?</summary><p>Yes. It’s a PDF that opens on any phone, tablet, or computer.</p></details>
+    <details><summary>Is there a refund?</summary><p>[Add your refund policy here, or remove this question.]</p></details>
+    <details><summary>Who do I contact if I have a problem?</summary><p>[Add your WhatsApp number or email here.]</p></details>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" style="padding-top:0">
+  <div class="wrap">
+    <h2>Your first naira online starts with one decision</h2>
+    <p class="lead" style="margin:0 auto 24px">Get the guide, pick your skill, and follow the 30-day plan.</p>
+    <a class="btn" href="https://selar.com/1c71607183" rel="noopener">BUY NOW</a>
+  </div>
+</section>
+
+<footer>© 2026 Obah Solomon. Income varies by skill, effort, and market conditions. No specific earnings are guaranteed.</footer>
+
+<!-- Sticky bar for phones -->
+<div class="sticky">
+  <div class="p">₦2,000</div>
+  <a class="btn" href="https://selar.com/1c71607183" rel="noopener">BUY NOW</a>
+</div>
+
+</body>
+</html>
